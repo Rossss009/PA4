@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROMOCIONES</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="shortcut icon" href="img/logo1.jpg" type="image/x-icon">
+</head>
+<body>
+  <audio src="audio/La petite fille de la mer (Remastered).mp3" autoplay loop></audio>
+  <div id="container">
+    <div id="principal">
+      <header>
+        <nav class="menu">
+          <h1>
+            SWEET TASTE
+          </h1>
+          <ul class="web">
+            <li><a href="index.html"><i class="fa-regular fa-heart"></i> INICIO</a></li>
+            <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> NOSOTROS</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+            <li><a href="galeria.html"><i class="fa-solid fa-image"></i> GALERIA</a></li>
+            <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+            <li><a href="promociones.html"><i class="fa-solid fa-gift"></i> PROMOCIONES</a></li>
+            <li><a href="combos.html"><i class="fa-solid fa-burger"></i> COMBOS</a></li>
+            <li><a href="contactos.html"><i class="fa-solid fa-address-book"></i> CONTACTO</a></li>
+          </ul>
+        </nav>
+      </header>
+
+
+
+
+
+
+
+
+
+
+
+<section class="promociones">
+    <div class="promocion">
+        <h2>PROMOCIONES EXCLUSIVAS</h2>
+        <p class="subtitulo">
+           Visita nuestra tienda y disfruta de nuestras ofertas a un gran precio.
+        </p>
+        <div class="promo">
+            <h3>¡2x1 en tortas!</h3>
+            <p>
+               Disfruta de deliciosos postres que te iluminaran el dia.
+            </p>
+            <button onclick="cupon()">
+               Reclamar Cupón
+            </button>
+        </div>
+    </div>
+</section>
+
+      
+
+
+
+
+
+
+
+
+
+      <footer>
+        <nav class="menu">
+          <ul class="redes">
+            <li><a href="https://x.com"><i class="fa-brands fa-square-x-twitter"></i></a></li>
+            <li><a href="https://facebook.com"><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://tiktok.com"><i class="fa-brands fa-tiktok"></i></a></li> 
+          </ul>
+        </nav>
+      </footer>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script>
+   function cupon(){
+   Swal.fire({
+   icon:"success",
+   title:"¡Cupón Activado!",
+   text:"Muestra este código en caja: SWEET009",
+   confirmButtonText:"Entendido"
+   });
+   }
+</script>
+</body>
+</html>
